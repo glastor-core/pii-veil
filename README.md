@@ -244,5 +244,6 @@ Contact us directly at: **[founder@glastor.es](mailto:founder@glastor.es)**
 
 Built and maintained by **[Glastor](https://glastor.es)** — Rust Systems Engineering & AI Privacy (@glastor-core).
 
-- **Technical Deep-Dive (RFD-007):** [How we built a 165 µs reversible PII anonymizer for LLMs and MCP in Rust](https://glastor.es/recursos/pii-veil-sub-millisecond-llm-anonymizer)
-- **Enterprise Rust Audits & Consulting:** [glastor.es/en](https://glastor.es/en)
+- **Technical Deep-Dive (RFD-007):** [English](https://glastor.es/en/resources/pii-veil-sub-millisecond-llm-anonymizer) · [Español](https://glastor.es/recursos/pii-veil-sub-millisecond-llm-anonymizer)
+- **Argentina Ley 25.326 / DNI & CUIT Mod-11 Guide (RFD-010):** [glastor.es/recursos/ley-25326-argentina-anonimizar-dni-cuit-llm-rust](https://glastor.es/recursos/ley-25326-argentina-anonimizar-dni-cuit-llm-rust)
+- **Enterprise Rust Audits & Consulting:** [Global (EN)](https://glastor.es/en) · [España / ES](https://glastor.es/) · [Argentina (AR)](https://glastor.es/argentina)
